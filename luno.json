@@ -21,12 +21,13 @@
     "basic3d.css"
   ],
   "files": [],
-  "processedCountSinceCheckpoint": 5,
+  "processedCountSinceCheckpoint": 6,
   "lastCheckpointTime": "2026-08-28T17:52:52.417Z",
   "pendingCheckpointDescription": "Replaced primitives with pulsating undulating bio-blob shader entity",
   "changedMethods": {
     "newBlob/Basic3d.js": "2026-08-28T18:01:19.193Z",
     "newBlob/src/Basic3d.js": "2026-08-28T18:01:19.193Z",
-    "newBlob/luno.json": "2026-08-28T17:56:21.151Z"
+    "newBlob/luno.json": "2026-08-28T17:56:21.151Z",
+    "Luno/core/LunoClassPatcher.js": "2026-08-28T18:59:00.819Z"
   }
 }
